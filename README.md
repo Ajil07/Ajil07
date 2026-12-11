@@ -34,3 +34,13 @@
     />
   </a>
 </div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/outro-card.svg" alt="About Ajil Reji" width="100%" />
+</div>
+
+<p align="center">
+  <a href="mailto:ajilreji95@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ajil-reji">LinkedIn</a>
+</p>
