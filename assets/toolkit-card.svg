@@ -1,0 +1,32 @@
+<svg width="860" height="156" viewBox="0 0 860 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="bgGrid2" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1b2238" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .cat { font-size: 10.5px; fill: #e11d48; letter-spacing: 2.2px; font-weight: 600; }
+      .item { font-size: 14px; fill: #e2e8f0; font-weight: 600; }
+      .sep { font-size: 14px; fill: #475569; }
+      .sub { font-size: 11.5px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="155" rx="16" fill="#090b14" stroke="#1e293b" stroke-width="1" />
+  <rect x="1" y="1" width="858" height="154" rx="16" fill="url(#bgGrid2)" />
+
+  
+  <text x="36" y="42" class="mono cat">LANGUAGES</text>
+  <text x="36" y="74" class="mono">
+    <tspan class="item">C</tspan><tspan class="sep">  ·  </tspan><tspan class="item">Verilog</tspan><tspan class="sep">  ·  </tspan><tspan class="item">Python</tspan>
+  </text>
+
+  
+  <text x="410" y="42" class="mono cat">HARDWARE</text>
+  <text x="410" y="74" class="mono">
+    <tspan class="item">ESP32</tspan><tspan class="sep">  ·  </tspan><tspan class="item">ATmega</tspan><tspan class="sep">  ·  </tspan><tspan class="item">Digital Logic</tspan>
+  </text>
+
+  <line x1="36" y1="104" x2="824" y2="104" stroke="#1e293b" stroke-width="1" />
+  <text x="36" y="132" class="mono sub">Trying things out in embedded systems, microcontrollers, and discrete logic circuits.</text>
+</svg>
